@@ -1,0 +1,8 @@
+# dsh-arabic-rtl bundle patch.
+#
+# Inserts the Host plugin row. The browser half is declared by `dsh.client`
+# in package.json and owns all of the rendering; this row exists only so the
+# Client module is served and loaded in the Web UI.
+- insert:
+    - id: arabic-rtl
+      name: dsh-arabic-rtl

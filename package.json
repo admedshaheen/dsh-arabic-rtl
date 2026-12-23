@@ -1,0 +1,45 @@
+{
+  "name": "dsh-arabic-rtl",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Right-to-left support for the DeepSeek Harness Web UI: Arabic paragraphs resolve their own direction, align to the right, and code blocks stay left-to-right.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "manifestVersion": 1
+  },
+  "license": "MIT",
+  "keywords": [
+    "arabic",
+    "rtl",
+    "bidi",
+    "right-to-left",
+    "deepseek-harness",
+    "plugin",
+    "i18n"
+  ],
+  "author": "Shaheen Shaheen",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

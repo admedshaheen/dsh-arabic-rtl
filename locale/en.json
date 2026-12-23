@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Arabic text direction",
+    "description": "Shows Arabic and other right-to-left text in reading order: each paragraph resolves its own direction and aligns to the right, while code blocks stay left-to-right."
+  }
+}
